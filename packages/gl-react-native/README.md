@@ -4,15 +4,17 @@
   <h1 align="center"> <code>gl-react-native</code> </h1>
 </p>
 
+[English](./README_en.md) | **简体中文**
+
 本项目基于 [gl-react-native](https://github.com/react-native-oh-library/gl-react/tree/master/packages/gl-react-native) 开发，为 React Native 鸿蒙（OpenHarmony）适配版本。
 
 该三方库的鸿蒙适配版本支持直接从仓库下载 tgz 使用，版本所属关系如下：
 
 | 三方库名称    | 三方库版本    | 发布信息     | 支持RN版本    | Autolink     | 编译API版本     | 社区基线版本    |  源码地址   |
 | ------------ | ------------ | ------------------------------ | ------------- | ------------- |------------------------ | ------------- | ------------- |
-| @react-native-ohos/gl-react-native | [~ 6.1.0(in progress)]() | [Github Releases]( https://github.com/react-native-oh-library/gl-react/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | 是 | API13+ | 6.1.0 | [master](https://github.com/tyBrave/gl-react/tree/master/packages/gl-react-native) |
-| @react-native-ohos/gl-react | [~ 1.0.0(in progress)]() | [Github Releases]( https://github.com/react-native-oh-library/gl-react/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | 是 | API13+ | 6.0.0 | [master](https://github.com/tyBrave/gl-react/tree/master/packages/gl-react) |
-| @react-native-ohos/expo-gl | [~ 1.0.0(in progress)]() | [Github Releases](https://github.com/tyBrave/expo/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | 是 | API13+ | 58.0.3 | [main](https://github.com/tyBrave/expo/tree/main/packages/expo-gl) |
+| @react-native-ohos/gl-react-native | [~ 6.1.0(in progress)]() | [Github Releases]( https://github.com/react-native-oh-library/gl-react/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | 是 | API13+ | 6.1.0 | [master](https://github.com/tyBrave/gl-react/tree/master/packages/gl-react-native) |
+| @react-native-ohos/gl-react | [~ 1.0.0(in progress)]() | [Github Releases]( https://github.com/react-native-oh-library/gl-react/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | 是 | API13+ | 6.0.0 | [master](https://github.com/tyBrave/gl-react/tree/master/packages/gl-react) |
+| @react-native-ohos/expo-gl | [~ 1.0.0(in progress)]() | [Github Releases](https://github.com/tyBrave/expo/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | 是 | API13+ | 58.0.3 | [main](https://github.com/tyBrave/expo/tree/main/packages/expo-gl) |
 
 ## 简介
 
@@ -41,7 +43,7 @@ yarn add @react-native-ohos/gl-react-native
 
 | RN 框架版本 | 鸿蒙化依赖库 | 支持版本范围 |
 | --- | --- | --- |
-| 0.72、0.77、0.82、0.84 | @react-native-ohos/gl-react | >=1.0.0 <1.1.0 |
+| 0.72、0.77、0.82、0.84、0.86 | @react-native-ohos/gl-react | >=1.0.0 <1.1.0 |
 | | @react-native-ohos/gl-react-native | >=6.1.0 <6.2.0 |
 | | @react-native-ohos/expo-gl | >=1.0.0 <1.1.0 |
 | | @react-native-ohos/expo-asset | >=1.0.0 <1.1.0 |
@@ -55,8 +57,7 @@ yarn add @react-native-ohos/gl-react-native
 
 |                                      | 是否支持autolink | RN框架版本 |
 |--------------------------------------|----------------|-----------|
-| ~ 6.1.0-beta.1                       | 是             |  0.72     |
-| ~ 1.0.0-beta.1                       | 是             |  0.72     |
+| ~ 6.1.0                       | 是             | 0.72、0.77、0.82、0.84、0.86 |
 
 使用AutoLink的工程需要根据该文档配置，Autolink框架指导文档：https://gitcode.com/openharmony-sig/ohos_react_native/blob/master/docs/zh-cn/Autolinking.md
 
@@ -232,7 +233,11 @@ ohpm install
 
 本文档内容基于以下版本验证通过：
 
-1. RNOH: 0.72.139; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+1. RNOH: 0.86.139; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+2. RNOH: 0.84.2; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+3. RNOH: 0.82.31; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+4. RNOH: 0.77.18; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+5. RNOH: 0.72.139; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
 
 ### 权限要求
 
@@ -437,15 +442,16 @@ BusProps
 ## 目录结构
 ````
 /gl-react                           # 项目根目录（上游 monorepo fork）
-└── packages/gl-react               # @react-native-ohos/gl-react（gl-react 核心别名包，纯 JS）
-    ├── src                         # gl-react 核心代码（Shaders/GLSL/Node/Bus/Uniform/connectSize 等）
-    ├── jtest                       # 单元测试
+├── packages/gl-react               # @react-native-ohos/gl-react（gl-react 核心别名包，纯 JS）
+│   └── src                         # gl-react 核心代码（Shaders/GLSL/Node/Bus/Uniform/connectSize 等）
+└── packages/gl-react-native        # @react-native-ohos/gl-react-native（gl-react-native 绑定别名包）
     ├── example                     # RNOH 验证工程（含 harmony 原生工程，20 个验证用例）
-    ├── react-native-ohos-gl-react-1.0.0-beta.1.tgz            # 本包 tgz
-    ├── react-native-ohos-gl-react-native-6.1.0-beta.1.tgz      # gl-react-native 绑定别名包 tgz
-    ├── react-native-ohos-expo-gl-1.0.0-beta.1.tgz              # expo-gl 鸿蒙适配 tgz（含 expo_gl.har）
-    ├── react-native-ohos-expo-asset-1.0.0-beta.1.tgz           # expo-asset 适配 tgz
-    ├── react-native-ohos-expo-modules-core-1.0.0-beta.1.tgz    # expo-modules-core 适配 tgz
+    │   ├── jtest                                                   # 单元测试
+    │   ├── react-native-ohos-gl-react-1.0.0-beta.1.tgz             # gl-react 核心别名包 tgz
+    │   ├── react-native-ohos-gl-react-native-6.1.0-beta.1.tgz      # gl-react-native 绑定别名包 tgz
+    │   ├── react-native-ohos-expo-gl-1.0.0-beta.1.tgz              # expo-gl 鸿蒙适配 tgz（含 expo_gl.har）
+    │   ├── react-native-ohos-expo-asset-1.0.0-beta.1.tgz           # expo-asset 适配 tgz
+    │   └── react-native-ohos-expo-modules-core-1.0.0-beta.1.tgz    # expo-modules-core 适配 tgz
     ├── README.md                   # 中文安装使用方法
     └── README_EN.md                # 英文安装使用方法
 ````

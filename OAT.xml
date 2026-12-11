@@ -85,32 +85,32 @@
                 <filteritem type="filepath" name=".*hvigorfile.ts"
                     desc="hvigor 构建脚本，DevEco Studio 自动生成，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/cpp/PackageProvider.cpp"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/cpp/PackageProvider.cpp"
                     desc="RNOH 工程模板文件，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/ets/RNPackagesFactory.ets"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/ets/RNPackagesFactory.ets"
                     desc="RNOH 工程模板文件（含少量接线配置），不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/ets/entryability/EntryAbility.ets"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/ets/entryability/EntryAbility.ets"
                     desc="DevEco Studio 工程模板，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/ets/entrybackupability/EntryBackupAbility.ets"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/ets/entrybackupability/EntryBackupAbility.ets"
                     desc="DevEco Studio 工程模板，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/ets/pages/Index.ets"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/ets/pages/Index.ets"
                     desc="DevEco Studio 工程模板，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/ohosTest/.*"
+                    name="packages/gl-react-native/example/harmony/entry/src/ohosTest/.*"
                     desc="DevEco Studio 自动化测试模板，不手动修改" />
-                <filteritem type="filepath" name="packages/gl-react/example/harmony/.clang-tidy"
+                <filteritem type="filepath" name="packages/gl-react-native/example/harmony/.clang-tidy"
                     desc="clang 工具配置文件，不修改版权头" />
-                <filteritem type="filepath" name="packages/gl-react/example/harmony/.clangd"
+                <filteritem type="filepath" name="packages/gl-react-native/example/harmony/.clangd"
                     desc="clang 工具配置文件，不修改版权头" />
-                <filteritem type="filepath" name="packages/gl-react/example/babel.config.js"
+                <filteritem type="filepath" name="packages/gl-react-native/example/babel.config.js"
                     desc="构建配置脚本，不修改版权头" />
-                <filteritem type="filepath" name="packages/gl-react/example/metro.config.js"
+                <filteritem type="filepath" name="packages/gl-react-native/example/metro.config.js"
                     desc="构建配置脚本，不修改版权头" />
-                <filteritem type="filepath" name="packages/gl-react/example/index.js"
+                <filteritem type="filepath" name="packages/gl-react-native/example/index.js"
                     desc="React Native 模板入口文件，不修改版权头" />
                 <filteritem type="filepath" name="babel.config.js" desc="上游仓库构建配置脚本，不修改版权头" />
                 <filteritem type="filepath" name=".prettierignore" desc="仓库工程配置文件，不修改版权头" />
@@ -127,7 +127,7 @@
                     desc="Codegen 生成文件，不手动修改" />
                 <!-- ===== 版权与声明文件 ===== -->
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/resources/rawfile/bundle.harmony.js"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/resources/rawfile/bundle.harmony.js"
                     desc="构建产物 JS Bundle，不添加版权头" />
                 <filteritem type="filename" name="LICENSE" desc="版权文件，不添加版权头" />
                 <filteritem type="filename" name="NOTICE" desc="第三方声明文件，不添加版权头" />
@@ -199,32 +199,32 @@
                 <filteritem type="filepath" name=".*hvigorfile.ts"
                     desc="hvigor 构建脚本，DevEco Studio 自动生成，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/cpp/PackageProvider.cpp"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/cpp/PackageProvider.cpp"
                     desc="RNOH 工程模板文件，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/ets/RNPackagesFactory.ets"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/ets/RNPackagesFactory.ets"
                     desc="RNOH 工程模板文件（含少量接线配置），不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/ets/entryability/EntryAbility.ets"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/ets/entryability/EntryAbility.ets"
                     desc="DevEco Studio 工程模板，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/ets/entrybackupability/EntryBackupAbility.ets"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/ets/entrybackupability/EntryBackupAbility.ets"
                     desc="DevEco Studio 工程模板，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/ets/pages/Index.ets"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/ets/pages/Index.ets"
                     desc="DevEco Studio 工程模板，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/ohosTest/.*"
+                    name="packages/gl-react-native/example/harmony/entry/src/ohosTest/.*"
                     desc="DevEco Studio 自动化测试模板，不手动修改" />
-                <filteritem type="filepath" name="packages/gl-react/example/harmony/.clang-tidy"
+                <filteritem type="filepath" name="packages/gl-react-native/example/harmony/.clang-tidy"
                     desc="clang 工具配置文件，不添加许可证头" />
-                <filteritem type="filepath" name="packages/gl-react/example/harmony/.clangd"
+                <filteritem type="filepath" name="packages/gl-react-native/example/harmony/.clangd"
                     desc="clang 工具配置文件，不添加许可证头" />
-                <filteritem type="filepath" name="packages/gl-react/example/babel.config.js"
+                <filteritem type="filepath" name="packages/gl-react-native/example/babel.config.js"
                     desc="构建配置脚本，不添加许可证头" />
-                <filteritem type="filepath" name="packages/gl-react/example/metro.config.js"
+                <filteritem type="filepath" name="packages/gl-react-native/example/metro.config.js"
                     desc="构建配置脚本，不添加许可证头" />
-                <filteritem type="filepath" name="packages/gl-react/example/index.js"
+                <filteritem type="filepath" name="packages/gl-react-native/example/index.js"
                     desc="React Native 模板入口文件，不添加许可证头" />
                 <filteritem type="filepath" name="babel.config.js" desc="上游仓库构建配置脚本，不添加许可证头" />
                 <filteritem type="filepath" name=".prettierignore" desc="仓库工程配置文件，不添加许可证头" />
@@ -239,7 +239,7 @@
                     name="packages/gl-react/harmony/gl_react_dev/src/main/ets/generated/.*"
                     desc="Codegen 生成文件，不手动修改" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/resources/rawfile/bundle.harmony.js"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/resources/rawfile/bundle.harmony.js"
                     desc="构建产物 JS Bundle，不添加许可证头" />
                 <filteritem type="filename" name="LICENSE" desc="版权文件，不添加许可证头" />
                 <filteritem type="filename" name="NOTICE" desc="第三方声明文件，不添加许可证头" />
@@ -251,10 +251,14 @@
                     desc="har 打包产物" />
                 <filteritem type="filepath" name="packages/gl-react/oh-rn-expo-gl-58.0.0.tgz"
                     desc="三方依赖 tgz 包" />
-                <filteritem type="filepath" name="packages/gl-react/example/harmony/hvigor/.*.tgz"
+                <filteritem type="filepath" name="packages/gl-react-native/example/harmony/hvigor/.*.tgz"
                     desc="hvigor 插件 tgz 包" />
+                <filteritem type="filepath" name="packages/gl-react-native/example/.*.tgz"
+                    desc="示例依赖的三方库 tgz 包" />
+                <filteritem type="filepath" name="packages/gl-react-native/example/.*.rar"
+                    desc="其他分支示例配置归档包" />
 
-                <filteritem type="filepath" name="packages/gl-react/jtest/coverage/.*"
+                <filteritem type="filepath" name="packages/gl-react-native/example/jtest/coverage/.*"
                     desc="测试覆盖率报告产物" />
                 <!-- ===== 上游图片 / 视频资源 ===== -->
                 <filteritem type="filepath" name="packages/cookbook/public/assets/.*"
@@ -263,15 +267,15 @@
                 <filteritem type="filepath" name="packages/cookbook-expo-camera/assets/.*"
                     desc="上游示例图标资源" />
                 <!-- ===== 鸿蒙工程图片资源 ===== -->
-                <filteritem type="filepath" name="packages/gl-react/example/assets/.*" desc="示例图片资源" />
+                <filteritem type="filepath" name="packages/gl-react-native/example/assets/.*" desc="示例图片资源" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/resources/.*"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/resources/.*"
                     desc="鸿蒙工程媒体资源" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/ohosTest/resources/.*"
+                    name="packages/gl-react-native/example/harmony/entry/src/ohosTest/resources/.*"
                     desc="鸿蒙工程测试资源" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/AppScope/resources/.*" desc="鸿蒙工程应用图标资源" />
+                    name="packages/gl-react-native/example/harmony/AppScope/resources/.*" desc="鸿蒙工程应用图标资源" />
                 <!-- ===== 含中文注释、被扫描器判为 binary 的自研源码文件（均已按要求添加版权头） ===== -->
                 <filteritem type="filepath" name="packages/gl-react/src/index.ts"
                     desc="自研源码（含中文注释），已添加版权头" />
@@ -298,15 +302,15 @@
                 <filteritem type="filepath"
                     name="packages/gl-react/harmony/gl_react_dev/src/main/ets/GlImageLoaderModule.ets"
                     desc="自研 ArkTS 源码（含中文注释），已添加版权头" />
-                <filteritem type="filepath" name="packages/gl-react/example/App.tsx"
+                <filteritem type="filepath" name="packages/gl-react-native/example/App.tsx"
                     desc="自研示例代码（含中文注释），已添加版权头" />
-                <filteritem type="filepath" name="packages/gl-react/example/demos/.*.tsx"
+                <filteritem type="filepath" name="packages/gl-react-native/example/demos/.*.tsx"
                     desc="自研示例代码（含中文注释），已添加版权头" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/entry/src/main/ets/AssetFileBridgePackage.ets"
+                    name="packages/gl-react-native/example/harmony/entry/src/main/ets/AssetFileBridgePackage.ets"
                     desc="自研 ArkTS 源码（含中文注释），已添加版权头" />
                 <filteritem type="filepath"
-                    name="packages/gl-react/example/harmony/hvigor/hvigor-config.json5"
+                    name="packages/gl-react-native/example/harmony/hvigor/hvigor-config.json5"
                     desc="hvigor 配置（含中文注释）" />
             </filefilter>
         </filefilterlist>
