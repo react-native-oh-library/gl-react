@@ -4,15 +4,17 @@
   <h1 align="center"> <code>gl-react-native</code> </h1>
 </p>
 
+**English** | [简体中文](./README.md)
+
 This project is based on [gl-react-native](https://github.com/react-native-oh-library/gl-react/tree/master/packages/gl-react-native) and is the OpenHarmony adaptation of gl-react-native for React Native.
 
 The OpenHarmony-adapted packages of this library can be downloaded as tgz directly from the repository. The version mapping is as follows:
 
 | Library Name    | Version    | Release Info     | RN Version Supported    | Autolink     | API Version     | Community Baseline    |  Source Code   |
 | ------------ | ------------ | ------------------------------ | ------------- | ------------- |------------------------ | ------------- | ------------- |
-| @react-native-ohos/gl-react-native | [~ 6.1.0(进行中)]() | [Github Releases]( https://github.com/react-native-oh-library/gl-react/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | Yes | API13+ | 6.1.0 | [master](https://github.com/tyBrave/gl-react/tree/master/packages/gl-react-native) |
-| @react-native-ohos/gl-react | [~ 1.0.0(进行中)]() | [Github Releases]( https://github.com/react-native-oh-library/gl-react/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | Yes | API13+ | 6.0.0 | [master](https://github.com/tyBrave/gl-react/tree/master/packages/gl-react) |
-| @react-native-ohos/expo-gl | [~ 1.0.0(进行中)]() | [Github Releases](https://github.com/tyBrave/expo/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | Yes | API13+ | 58.0.3 | [main](https://github.com/tyBrave/expo/tree/main/packages/expo-gl) |
+| @react-native-ohos/gl-react-native | [~ 6.1.0(进行中)]() | [Github Releases]( https://github.com/react-native-oh-library/gl-react/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | Yes | API13+ | 6.1.0 | [master](https://github.com/tyBrave/gl-react/tree/master/packages/gl-react-native) |
+| @react-native-ohos/gl-react | [~ 1.0.0(进行中)]() | [Github Releases]( https://github.com/react-native-oh-library/gl-react/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | Yes | API13+ | 6.0.0 | [master](https://github.com/tyBrave/gl-react/tree/master/packages/gl-react) |
+| @react-native-ohos/expo-gl | [~ 1.0.0(进行中)]() | [Github Releases](https://github.com/tyBrave/expo/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | Yes | API13+ | 58.0.3 | [main](https://github.com/tyBrave/expo/tree/main/packages/expo-gl) |
 
 ## Introduction
 
@@ -42,7 +44,7 @@ Choose the library versions matching the RN framework version of your applicatio
 
 | RN Framework Version | OpenHarmony-adapted Library | Supported Version Range |
 | --- | --- | --- |
-| 0.72、0.77、0.82、0.84 | @react-native-ohos/gl-react | >=1.0.0 <1.1.0 |
+| 0.72, 0.77, 0.82, 0.84, 0.86 | @react-native-ohos/gl-react | >=1.0.0 <1.1.0 |
 | | @react-native-ohos/gl-react-native | >=6.1.0 <6.2.0 |
 | | @react-native-ohos/expo-gl | >=1.0.0 <1.1.0 |
 | | @react-native-ohos/expo-asset | >=1.0.0 <1.1.0 |
@@ -56,8 +58,7 @@ The OpenHarmony implementation of this library depends on the adapted libraries 
 
 |                                      | Autolink Supported | RN Framework Version |
 |--------------------------------------|----------------|-----------|
-| ~ 6.1.0-beta.1                       | Yes            |  0.72     |
-| ~ 1.0.0-beta.1                       | Yes            |  0.72     |
+| ~ 6.1.0                       | Yes            | 0.72, 0.77, 0.82, 0.84, 0.86 |
 
 Projects using AutoLink should follow the Autolink guide: https://gitcode.com/openharmony-sig/ohos_react_native/blob/master/docs/zh-cn/Autolinking.md
 
@@ -233,7 +234,11 @@ Then build and run.
 
 The content of this document has been verified on:
 
-1. RNOH: 0.72.139; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+1. RNOH: 0.86.139; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+2. RNOH: 0.84.2; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+3. RNOH: 0.82.31; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+4. RNOH: 0.77.18; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
+5. RNOH: 0.72.139; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 5.0; ROM: 6.0.0;
 
 ### Permission Requirements
 
@@ -438,15 +443,16 @@ None
 ## Directory Structure
 ````
 /gl-react                           # project root (upstream monorepo fork)
-└── packages/gl-react               # @react-native-ohos/gl-react (gl-react core alias package, pure JS)
-    ├── src                         # gl-react core code (Shaders/GLSL/Node/Bus/Uniform/connectSize, etc.)
-    ├── jtest                       # unit tests
+├── packages/gl-react               # @react-native-ohos/gl-react (gl-react core alias package, pure JS)
+│   └── src                         # gl-react core code (Shaders/GLSL/Node/Bus/Uniform/connectSize, etc.)
+└── packages/gl-react-native        # @react-native-ohos/gl-react-native (gl-react-native binding alias package)
     ├── example                     # RNOH verification project (with the harmony native project, 20 test cases)
-    ├── react-native-ohos-gl-react-1.0.0-beta.1.tgz            # tgz of this package
-    ├── react-native-ohos-gl-react-native-6.1.0-beta.1.tgz      # gl-react-native binding alias package tgz
-    ├── react-native-ohos-expo-gl-1.0.0-beta.1.tgz              # expo-gl OpenHarmony adaptation tgz (with expo_gl.har)
-    ├── react-native-ohos-expo-asset-1.0.0-beta.1.tgz           # expo-asset adaptation tgz
-    ├── react-native-ohos-expo-modules-core-1.0.0-beta.1.tgz    # expo-modules-core adaptation tgz
+    │   ├── jtest                                                   # unit tests
+    │   ├── react-native-ohos-gl-react-1.0.0-beta.1.tgz             # tgz of the gl-react core alias package
+    │   ├── react-native-ohos-gl-react-native-6.1.0-beta.1.tgz      # gl-react-native binding alias package tgz
+    │   ├── react-native-ohos-expo-gl-1.0.0-beta.1.tgz              # expo-gl OpenHarmony adaptation tgz (with expo_gl.har)
+    │   ├── react-native-ohos-expo-asset-1.0.0-beta.1.tgz           # expo-asset adaptation tgz
+    │   └── react-native-ohos-expo-modules-core-1.0.0-beta.1.tgz    # expo-modules-core adaptation tgz
     ├── README.md                   # Installation and usage (Chinese)
     └── README_EN.md                # Installation and usage (English)
 ````
